@@ -275,11 +275,11 @@ $requiredSitemapUrls = @(
   "https://marb.cadclaw.io/",
   "https://marb.cadclaw.io/astra-vs-grok/",
   "https://marb.cadclaw.io/robotic-hand/",
-  "https://marb.cadclaw.io/robotic-hand/halden-local-update/",
+  "https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/",
   "https://marb.cadclaw.io/robotic-hand/handbench-baseline/",
   "https://marb.cadclaw.io/robotic-hand/handbench-technical-report/",
-  "https://marb.cadclaw.io/robotic-hand/halden-mkiii/",
-  "https://marb.cadclaw.io/robotic-hand/dexter/",
+  "https://marb.cadclaw.io/robotic-hand/sunnyhand-mkiv/",
+  "https://marb.cadclaw.io/robotic-hand/sunnyhand-design-review/",
   "https://marb.cadclaw.io/first-results/",
   "https://marb.cadclaw.io/pascal/",
   "https://marb.cadclaw.io/recap/",
@@ -293,7 +293,7 @@ if ($sitemapUrls.Count -ne $requiredSitemapUrls.Count) {
 }
 foreach ($node in $sitemapNodes) {
   $route = $node.SelectSingleNode("./*[local-name()='loc']").InnerText
-  $expectedLastmod = if ($route -eq "https://marb.cadclaw.io/robotic-hand/halden-local-update/") { "2026-10-09" } elseif ($route -in @("https://marb.cadclaw.io/", "https://marb.cadclaw.io/robotic-hand/", "https://marb.cadclaw.io/studies/")) { "2026-10-04" } elseif ($route -eq "https://marb.cadclaw.io/robotic-hand/dexter/") { "2026-09-27" } elseif ($route -eq "https://marb.cadclaw.io/robotic-hand/halden-mkiii/") { "2026-09-23" } elseif ($route -in @("https://marb.cadclaw.io/robotic-hand/handbench-baseline/", "https://marb.cadclaw.io/robotic-hand/handbench-technical-report/")) { "2026-09-20" } elseif ($route -eq "https://marb.cadclaw.io/astra-vs-grok/") { "2026-09-17" } else { "2026-08-11" }
+  $expectedLastmod = if ($route -eq "https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/") { "2026-10-09" } elseif ($route -in @("https://marb.cadclaw.io/", "https://marb.cadclaw.io/robotic-hand/", "https://marb.cadclaw.io/studies/")) { "2026-10-04" } elseif ($route -eq "https://marb.cadclaw.io/robotic-hand/sunnyhand-design-review/") { "2026-09-27" } elseif ($route -eq "https://marb.cadclaw.io/robotic-hand/sunnyhand-mkiv/") { "2026-09-23" } elseif ($route -in @("https://marb.cadclaw.io/robotic-hand/handbench-baseline/", "https://marb.cadclaw.io/robotic-hand/handbench-technical-report/")) { "2026-09-20" } elseif ($route -eq "https://marb.cadclaw.io/astra-vs-grok/") { "2026-09-17" } else { "2026-08-11" }
   $lastmod = $node.SelectSingleNode("./*[local-name()='lastmod']")
   if ($null -eq $lastmod -or $lastmod.InnerText -ne $expectedLastmod) {
     throw "Sitemap route has an incorrect lastmod: $route"
@@ -346,13 +346,13 @@ $jsonLdCount = 0
 $jsonLdHashes = @()
 # One reviewed, self-contained interactive exhibit. This exact-byte exception
 # does not permit scripts on any other page or broaden CSP to arbitrary files.
-$exhibitRoute = "robotic-hand/halden-mkiii/index.html"
-$exhibitModule = Join-Path $Target "robotic-hand/halden-mkiii/assets/halden-mkiv-bcc0fe68823a.js"
-$exhibitSha256 = "bcc0fe68823a3811a3947c55c041c138bf41c2d5386e33702f7f34559b7b1c9e"
-$exhibitHashToken = "sha256-vMD+aII6OBGjlHxVwEHBOL9BwtU4bjNwL380VZt7HJ4="
-$exhibitScriptTag = '<script type="module" src="./assets/halden-mkiv-bcc0fe68823a.js" integrity="sha256-vMD+aII6OBGjlHxVwEHBOL9BwtU4bjNwL380VZt7HJ4=" crossorigin="anonymous"></script>'
+$exhibitRoute = "robotic-hand/sunnyhand-mkiv/index.html"
+$exhibitModule = Join-Path $Target "robotic-hand/sunnyhand-mkiv/assets/sunnyhand-mkiv-d14a56190571.js"
+$exhibitSha256 = "d14a56190571aa5f0c2cb5992089ae50c27dc89ab730e25c934aa1b1c7b20d00"
+$exhibitHashToken = "sha256-0UpWGQVxql8MLLWZIImuUMJ9yJq3MOJck0qhsceyDQA="
+$exhibitScriptTag = '<script type="module" src="./assets/sunnyhand-mkiv-d14a56190571.js" integrity="sha256-0UpWGQVxql8MLLWZIImuUMJ9yJq3MOJck0qhsceyDQA=" crossorigin="anonymous"></script>'
 if ((Get-FileHash -LiteralPath $exhibitModule -Algorithm SHA256).Hash.ToLowerInvariant() -ne $exhibitSha256) {
-  throw "Unreviewed Halden module bytes"
+  throw "Unreviewed SunnyHand Mk-IV module bytes"
 }
 $exhibitScriptCount = 0
 $attributePattern = '(?i)\b(?:href|src)\s*=\s*["'']([^"'']+)["'']'
@@ -394,7 +394,7 @@ foreach ($htmlFile in $htmlFiles) {
   $moduleCount = 0
   if ((Get-PublishRelativePath $htmlFile.FullName) -eq $exhibitRoute) {
     $moduleCount = [regex]::Matches($raw, [regex]::Escape($exhibitScriptTag)).Count
-    if ($moduleCount -ne 1) { throw "Halden must load exactly one reviewed module with SRI" }
+    if ($moduleCount -ne 1) { throw "SunnyHand Mk-IV must load exactly one reviewed module with SRI" }
     $exhibitScriptCount += $moduleCount
   }
   if ($allScriptCount -ne ($jsonLdMatches.Count + $moduleCount)) {
@@ -415,7 +415,7 @@ foreach ($htmlFile in $htmlFiles) {
   }
 }
 
-if ($exhibitScriptCount -ne 1) { throw "Missing reviewed Halden exhibit" }
+if ($exhibitScriptCount -ne 1) { throw "Missing reviewed SunnyHand Mk-IV exhibit" }
 if ($jsonLdCount -lt 1) { throw "No JSON-LD found in published HTML" }
 if ($headersText -match "script-src\s+'none'" -or $headersText -match "script-src[^;]*'unsafe-inline'" -or $headersText -match "script-src[^;]*'unsafe-eval'") {
   throw "CSP script policy must allow only reviewed script hashes"

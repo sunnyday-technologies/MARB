@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>HandBench update: execution works, reconstruction remains incomplete | MARB</title>
-  <meta name="description" content="Local Qwen completed the Halden test workflow but reconstructed 0 of 48 scored groups. A separate Astra Medium development run on DexHand matched 16 of 100. Neither is ranked.">
-  <link rel="canonical" href="https://marb.cadclaw.io/robotic-hand/halden-local-update/">
+  <meta name="description" content="Local Qwen completed the SunnyHand Mk-IV test workflow but reconstructed 0 of 48 scored groups. A separate Astra Medium development run on DexHand matched 16 of 100. Neither is ranked.">
+  <link rel="canonical" href="https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/">
   <meta property="og:title" content="HandBench update: execution works, reconstruction remains incomplete">
-  <meta property="og:description" content="A working local test workflow, an anchor-only Halden return, and a separate DexHand development result. Methods, failures and limits.">
-  <meta property="og:type" content="article"><meta property="og:url" content="https://marb.cadclaw.io/robotic-hand/halden-local-update/">
-  <meta property="og:image" content="https://marb.cadclaw.io/robotic-hand/halden-local-update/assets/halden-reference-highfive.png">
-  <meta property="og:image:alt" content="Straight-on high-five view of the Halden reference hand with color-coded components. Not a Qwen reconstruction.">
+  <meta property="og:description" content="A working local test workflow, an anchor-only SunnyHand Mk-IV return, and a separate DexHand development result. Methods, failures and limits.">
+  <meta property="og:type" content="article"><meta property="og:url" content="https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/">
+  <meta property="og:image" content="https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/assets/sunnyhand-reference-highfive.png">
+  <meta property="og:image:alt" content="Straight-on high-five view of the SunnyHand Mk-IV reference hand with color-coded components. Not a Qwen reconstruction.">
   <meta property="article:modified_time" content="2026-10-09">
   <meta property="article:published_time" content="2026-10-04"><meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/CADCLAW_logo.jpg" type="image/jpeg"><link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/astra-vs-grok/story.css"><link rel="stylesheet" href="/robotic-hand/handbench-baseline/article.css">
-  <link rel="stylesheet" href="/robotic-hand/halden-local-update/article.css?v=highfive-20261009">
+  <link rel="stylesheet" href="/robotic-hand/sunnyhand-local-update/article.css?v=highfive-20261009">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="MARB agent-readable summary">
 </head>
 <body>
@@ -22,16 +22,16 @@
 <main><article class="story handbench">
   <p class="eyebrow">Sunnyday Technologies · October 4, 2026 · Development results, unranked</p>
   <h1>HandBench update: execution works, reconstruction remains incomplete</h1>
-  <p class="lede">Local Qwen completed the Halden test workflow, including image feedback and grading. It did not reconstruct the hand: only the fixed anchor was saved, for <strong>0 of 48 scored groups</strong>.</p>
-  <figure class="hand-hero"><a href="assets/halden-reference-highfive.png"><img src="assets/halden-reference-highfive.png" alt="Straight-on high-five view of Halden: four upright fingers, thumb to the left and palm facing the viewer, with color-coded components." width="1400" height="1600" fetchpriority="high"></a><figcaption><strong>The Halden reference hand.</strong> Straight-on high-five view. Colors distinguish mesh components, not materials. This editorial render is not a benchmark input or Qwen's reconstruction.</figcaption></figure>
+  <p class="lede">Local Qwen completed the SunnyHand Mk-IV test workflow, including image feedback and grading. It did not reconstruct the hand: only the fixed anchor was saved, for <strong>0 of 48 scored groups</strong>.</p>
+  <figure class="hand-hero"><a href="assets/sunnyhand-reference-highfive.png"><img src="assets/sunnyhand-reference-highfive.png" alt="Straight-on high-five view of SunnyHand Mk-IV: four upright fingers, thumb to the left and palm facing the viewer, with color-coded components." width="1400" height="1600" fetchpriority="high"></a><figcaption><strong>The SunnyHand Mk-IV reference hand.</strong> Straight-on high-five view. Colors distinguish mesh components, not materials. This editorial render is not a benchmark input or Qwen's reconstruction.</figcaption></figure>
   <p>This follows our <a href="/robotic-hand/handbench-baseline/">initial Amazing Hand study</a>. The immediate goal was to establish a local workflow that could save an assembly, return inspection images to the model, preserve the submission and grade it. That cycle now works under one tested configuration. Assembly quality remains the problem.</p>
   <aside class="scope"><strong>No new leaderboard ranking.</strong> These were assisted development attempts with changing software and prompts, not repeated trials under a fixed benchmark protocol. A separate DexHand result appears below; it is not an Astra–Qwen comparison.</aside>
 
-  <h2>The Halden case</h2>
-  <p>Halden is our own AI-authored hand concept, developed for this testing program. The September 24 snapshot contains <strong>49 rigid groups comprising 90 solids</strong>. Ten flexible groups are excluded. One rigid group is the supplied alignment anchor and receives no credit; the other 48 are scored against the retained reference at a <strong>1 mm placement tolerance</strong>.</p>
+  <h2>The SunnyHand Mk-IV case</h2>
+  <p>SunnyHand Mk-IV is our own AI-authored hand concept, developed for this testing program. The September 24 snapshot contains <strong>49 rigid groups comprising 90 solids</strong>. Ten flexible groups are excluded. One rigid group is the supplied alignment anchor and receives no credit; the other 48 are scored against the retained reference at a <strong>1 mm placement tolerance</strong>.</p>
   <p>The participant receives component geometry and eight reference views, not the completed assembly or its placement data. This digital reconstruction task does not establish grasping performance, strength or physical buildability.</p>
   <div class="comparison">
-    <figure><a href="assets/halden-reference-highfive.png"><img src="assets/halden-reference-highfive.png" alt="Color-coded Halden reference hand with the palm facing the viewer and fingers upright." width="1400" height="1600" loading="lazy"></a><figcaption><strong>Reference.</strong> Unchanged reference geometry. Both editorial views use the same camera, scale and component colors.</figcaption></figure>
+    <figure><a href="assets/sunnyhand-reference-highfive.png"><img src="assets/sunnyhand-reference-highfive.png" alt="Color-coded SunnyHand Mk-IV reference hand with the palm facing the viewer and fingers upright." width="1400" height="1600" loading="lazy"></a><figcaption><strong>Reference.</strong> Unchanged reference geometry. Both editorial views use the same camera, scale and component colors.</figcaption></figure>
     <figure><a href="assets/qwen-return-highfive.png"><img src="assets/qwen-return-highfive.png" alt="Qwen's saved assembly from the same straight-on camera: only the anchor housing remains, without fingers or thumb." width="1400" height="1600" loading="lazy"></a><figcaption><strong>Returned assembly.</strong> Rendered from the unchanged saved submission for this article; this is not an in-run checkpoint. Only the fixed anchor remains.</figcaption></figure>
   </div>
 
@@ -42,7 +42,7 @@
 
   <h2>The failures remain part of the record</h2>
   <p>Six local attempts were retained across preparation and repair. The interface changed between them, so they must not be treated as six equivalent model trials.</p>
-  <div class="table-scroll" role="region" aria-label="Retained Halden development attempts" tabindex="0"><table>
+  <div class="table-scroll" role="region" aria-label="Retained SunnyHand Mk-IV development attempts" tabindex="0"><table>
     <thead><tr><th scope="col">Attempt condition</th><th scope="col">Model requests</th><th scope="col">Outcome</th><th scope="col">Matched / scored</th></tr></thead>
     <tbody>
       <tr><td>Original interface</td><td>1</td><td>Response truncated; no saved assembly</td><td>Not graded</td></tr>
@@ -58,10 +58,10 @@
   <h2>A separate DexHand development result</h2>
   <p><strong>Astra Medium (gpt-6-astra)</strong> completed a development run on a partial, 101-instance DexHand snapshot. It returned all 101 instances in <strong>14.96 minutes</strong>, using 16 CAD calls with no failed CAD calls. With the anchor excluded, <strong>16 of 100 instances</strong> matched the reference under that case's <strong>5 mm distance screen</strong>.</p>
   <p>The record also retains an earlier failed hand attempt, graded 0/100, and a separate runtime qualification. The completed return initially exceeded the grader's time allowance. A metric-preserving evaluator change then graded the same frozen geometry; the assembly was not repaired or rerun for that grade.</p>
-  <p>This was an assisted, adaptive test. The partial source snapshot does not fully determine a unique hand pose, so the measurement describes agreement with one reference, not mechanical correctness. Its case, tolerance and assistance differ from Halden. The two scores cannot rank Astra against Qwen. No DexHand CAD or imagery is redistributed with this update.</p>
+  <p>This was an assisted, adaptive test. The partial source snapshot does not fully determine a unique hand pose, so the measurement describes agreement with one reference, not mechanical correctness. Its case, tolerance and assistance differ from SunnyHand Mk-IV. The two scores cannot rank Astra against Qwen. No DexHand CAD or imagery is redistributed with this update.</p>
 
   <h2>What comes next</h2>
-  <p>Freeze the Halden task and adapter, then run repeated local trials with the same budget and scoring. Report every attempt, including setup failures and incomplete returns. That will provide a basis for measuring improvement without confusing software repairs with model capability.</p>
+  <p>Freeze the SunnyHand Mk-IV task and adapter, then run repeated local trials with the same budget and scoring. Report every attempt, including setup failures and incomplete returns. That will provide a basis for measuring improvement without confusing software repairs with model capability.</p>
   <p>For now, the result is narrower: <strong>one local configuration completes the test workflow; a successful hand reconstruction has not been demonstrated.</strong> Nightly scheduling and cross-host qualification remain outstanding. The <a href="/robotic-hand/">hand results page</a> keeps these development observations separate from ranked entries.</p>
 </article></main>
 <footer><p>CADCLAW / MARB · Sunnyday Technologies</p><p>Publisher-run digital tests. No physical validation or endorsement by the hand projects is implied.</p></footer>
