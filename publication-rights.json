@@ -6,13 +6,13 @@
   "release_hold": "",
   "supported_by_repository_hash": [],
   "rights_cleared_for_release": [
-    "publishing/media/halden-usd-brep-comparison-social-v1.png",
-    "publishing/robotic-hand/halden-local-update/assets/halden-reference-highfive.png",
-    "publishing/robotic-hand/halden-local-update/assets/qwen-return-highfive.png",
-    "publishing/robotic-hand/halden-local-update/assets/halden-reference-oblique.png",
-    "publishing/robotic-hand/halden-local-update/assets/qwen-return-oblique.png",
-    "publishing/robotic-hand/halden-local-update/assets/halden-reference-front.png",
-    "publishing/robotic-hand/halden-local-update/assets/qwen-return-front.png",
+    "publishing/media/sunnyhand-usd-brep-comparison-social-v1.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/sunnyhand-reference-highfive.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/qwen-return-highfive.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/sunnyhand-reference-oblique.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/qwen-return-oblique.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/sunnyhand-reference-front.png",
+    "publishing/robotic-hand/sunnyhand-local-update/assets/qwen-return-front.png",
     "publishing/media/astra-vs-grok/position-and-coverage.png",
     "publishing/media/astra-vs-grok/gap-and-coverage.png",
     "publishing/media/astra-vs-grok/grok-a01.png",
@@ -57,8 +57,8 @@
     "publishing/media/handbench-technical-report/grok-01-views.png",
     "publishing/media/handbench-technical-report/grok-02-views.png",
     "publishing/media/handbench-technical-report/grok-03-views.png",
-    "publishing/media/dexter/dexter-rest.png",
-    "publishing/media/dexter/dexter-pinch.png"
+    "publishing/media/sunnyhand/sunnyhand-rest.png",
+    "publishing/media/sunnyhand/sunnyhand-pinch.png"
   ],
   "owner_or_counsel_review_required": [],
   "excluded_from_release": [
@@ -66,10 +66,10 @@
   ],
   "tracked_repository_hold": [],
   "notes": [
-    "2026-10-15: owner approved making and deploying the narrow Halden comparison social-preview repair. The new 1200x630 card proportionally fits the full previously cleared Halden reference high-five render without cropping anatomy or changing geometry. Source SHA-256 8e2d506de0c9e24611dc7788eec7780465451f28c9f702a59bcfaf573ff91835; card SHA-256 357f8dfee79059d88f6295b4c438a159f5572f6c5130fa8c4beb2a6f8be0bf9b. Only comparison head metadata and this image change in the public artifact; viewer, geometry, motion and measurement evidence remain unchanged.",
+    "2026-10-15: owner approved making and deploying the narrow SunnyHand Mk-IV comparison social-preview repair. The new 1200x630 card proportionally fits the full previously cleared SunnyHand Mk-IV reference high-five render without cropping anatomy or changing geometry. Source SHA-256 8e2d506de0c9e24611dc7788eec7780465451f28c9f702a59bcfaf573ff91835; card SHA-256 357f8dfee79059d88f6295b4c438a159f5572f6c5130fa8c4beb2a6f8be0bf9b. Only comparison head metadata and this image change in the public artifact; viewer, geometry, motion and measurement evidence remain unchanged.",
     "2026-10-09 visual revision: owner requested a straight-on high-five view with distinct component colors. Two editorial CAD renders use unchanged retained reference and submission meshes, a matched camera and scale, and consistent colors for connected mesh components. No geometry, pose, benchmark input or score changes. These post-run illustrations are labeled as editorial views, not model inputs or in-run checkpoints. Only the PNGs enter the public artifact; earlier images remain available for existing links.",
-    "2026-10-04 visual revision: owner requested a palm-and-fingers view. Cleared the existing Halden oblique reference PNG and a matching camera-only render of the unchanged saved Qwen assembly. No geometry, benchmark input or score changes. The article identifies the post-run render; earlier front PNGs remain available for existing links.",
-    "2026-10-04: owner approved publication of the Halden local-workflow development update and separate DexHand aggregate result. Two unmodified Halden render PNGs from the owner-authored benchmark concept are cleared for this article. No DexHand images, CAD, private paths, raw logs, participant archives or placement keys enter this release. Results remain unranked and do not establish physical validation.",
+    "2026-10-04 visual revision: owner requested a palm-and-fingers view. Cleared the existing SunnyHand Mk-IV oblique reference PNG and a matching camera-only render of the unchanged saved Qwen assembly. No geometry, benchmark input or score changes. The article identifies the post-run render; earlier front PNGs remain available for existing links.",
+    "2026-10-04: owner approved publication of the SunnyHand Mk-IV local-workflow development update and separate DexHand aggregate result. Two unmodified SunnyHand Mk-IV render PNGs from the owner-authored benchmark concept are cleared for this article. No DexHand images, CAD, private paths, raw logs, participant archives or placement keys enter this release. Results remain unranked and do not establish physical validation.",
     "2026-09-27: Owner instructed proceeding with the reviewed Dexter publication plan. Two Sunnyday-captured screenshots of the owner-directed digital hand exhibit are cleared for this illustrated review. Images do not imply physical validation or extend raw CAD distribution rights. Internal evidence/privacy and reader critics were followed by executive editorial review.",
     "2026-09-20: owner authorized publication of the internally reviewed HandBench technical report and its six actual-assembly figures. Manuscript SHA-256 6abeb17e6f26f4e707c30c18f4d26c4cc277bba4987555efd794308467a28e26; PDF SHA-256 cd1745100e2b8755e0f5399bf5687b48a950791d64016ae8d100f45f1d3cac3f. Figures are Sunnyday-created post-hoc renders of retained candidate arrangements of the Pollen Robotics Amazing Hand case; they are cleared for this technical reporting use, with project attribution and the upstream Apache-2.0 license included. This record does not clear distribution of raw third-party CAD or withheld reference placements. Independent scientific, methods and privacy critics followed by an executive editor accepted the report. Figure hashes, source provenance, reviewed scope and authorization are retained privately. Only the report, six PNGs, PDF, component counts and license notice are added; no candidate archives, raw CAD, answer keys, logs or internal reviews enter the site artifact.",
     "2026-09-19: owner requested publication of the reviewed HandBench article (approved prose SHA-256 88f3387f2ae762c8db65e63240345a01e6af6fb185556aa49edd5640a7882e2d). Five visuals are cleared under this approval: one generated conceptual hero with no source geometry input, and four original Sunnyday explanatory/data figures. Three independent AI critics followed by an AI executive editor reviewed the copy. Nonessential PNG metadata is removed without altering image pixels. No raw CAD, answer keys, return archives, logs or internal editorial notes enter the release. Supporting authorization, source provenance and original image hashes remain privately retained.",
@@ -104,7 +104,7 @@
   ],
   "interactive_artifact_releases": [
     {
-      "id": "halden-authored-usd-brep-diagnostic-20261014",
+      "id": "sunnyhand-authored-usd-brep-diagnostic-20261014",
       "route": "/robotic-hand/usd-brep-comparison/",
       "owner": "Sunnyday Technologies",
       "reviewed_on": "2026-10-14",
@@ -117,10 +117,10 @@
       "source_step_sha256": "356ed1fd967696bd9bf9393260950db2556649fd867ea5f52cf81e381721e64d",
       "matching_source_commit": "edbd541b1a9d2e9eb7eb5706309239aa3d94e2e6",
       "measured_candidate_commit": "123aad33e6423145a4fc6f1ee0c889938a9b0e0c",
-      "inventory_sha256": "2cfef793d28326a9220c0d8fbfb7fc99a5a44232e2d3154f6bbd511f42a663fa",
+      "inventory_sha256": "30defcc3b788cb89ee3c61c170227e7c1edcb62d2fb04a74d9de2c727ce8f5b4",
       "entry_module": {
-        "url": "./viewer.js?v=076dffe901f51bf1",
-        "integrity": "sha256-B23/6QH1G/FSzZVrk2mNfnP7M6WE/P53nHeL7XcGOWo="
+        "url": "./viewer.js?v=8b87c6a23928e3e3",
+        "integrity": "sha256-i4fGojko4+Ps/zMLKn2CNdQpzayTjlMkN7Cpnwr8lz8="
       },
       "third_party_notices": [
         "publishing/robotic-hand/usd-brep-comparison/THIRD_PARTY_NOTICES.txt",
@@ -129,33 +129,33 @@
       "artifacts": [
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/comparison-receipt.json",
-          "sha256": "6b8b487d19637c4036b4ff12237c139c16eb36cb199fb55f6b1dde9ed3e9ede4",
-          "bytes": 5982
+          "sha256": "976abbe9aef8d5d3db3a1e71959bb456964b04f69b6af212c4c36415097032fd",
+          "bytes": 5994
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/core-metrics.json",
-          "sha256": "f171a7510ab1a8224abf46310ec2599291bf38f2295793c1c74a444a2b347c1a",
-          "bytes": 2917
+          "sha256": "38eec4ba6550220e881a73472e871e816d7ca1951182822f7ad2da9600b3ca38",
+          "bytes": 2935
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/gx10-metrics.json",
-          "sha256": "38a593436b8fa29e62a1265a9c151061f0ee8a5473e6901a1a58d3b6857e9d01",
-          "bytes": 14906
+          "sha256": "17f541a3ee71e8bb2cabb874d4e1e0473968fcb60e1c4bf7cc5f8e0f37ff5925",
+          "bytes": 14918
         },
         {
-          "path": "publishing/robotic-hand/usd-brep-comparison/assets/halden-exact.usda",
+          "path": "publishing/robotic-hand/usd-brep-comparison/assets/sunnyhand-exact.usda",
           "sha256": "e03482aeb6cd7f87bc5180b178a1f1c45cd4916ca44deff29a9d6a1e7a342075",
           "bytes": 3856534
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/manifest.json",
-          "sha256": "8d37c0ee98d717a64e8c6c7721fc2a9a06cb232f09f94ebefce2c565c24f9d8f",
-          "bytes": 55520
+          "sha256": "c652f427905f35ab8952dde35bd5fc490a220e158a8f58756d3ccb07293196d3",
+          "bytes": 55526
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/motion-metadata.json",
-          "sha256": "43fdaee972387f7abef9cf21c8b41c19f2ece511faa8228f34b6648596c5224a",
-          "bytes": 52819
+          "sha256": "0fe8c216dd7f4554e5d452b8afa9ea6a1550624488f27bd30dad89272ad863f3",
+          "bytes": 52825
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/assets/nvidia-meshes.bin",
@@ -189,18 +189,18 @@
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/index.html",
-          "sha256": "85789d38d14dc5416ea21db6b1ed926354f7b5dfdc9b2df1c386900d2d246650",
-          "bytes": 12089
+          "sha256": "08bf82efd454e90b5650a51265e990a0089e4532c4e2d504a7a3713c1e79be76",
+          "bytes": 12119
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/motion-adapter.js",
-          "sha256": "175596f589cf9497e1da74eb1379d07b9da5326f0c2f4392d6fe4fb1b1034831",
-          "bytes": 4174
+          "sha256": "e75b66a9f6c3b9edddc4d4a5cb17d06e2a4c7f4698c9ae0b2e3c02510d7d3e9d",
+          "bytes": 4177
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/THIRD_PARTY_NOTICES.txt",
-          "sha256": "95e55b32df2505ae4dd567aa8727754ab33082b59aec41301d10cbe4acaf0f41",
-          "bytes": 1442
+          "sha256": "29bc871e6d3f1e2331bfc605fab98cfe240cb995d6d81b3e7c2546d5bcb20e81",
+          "bytes": 1454
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/viewer.css",
@@ -209,8 +209,8 @@
         },
         {
           "path": "publishing/robotic-hand/usd-brep-comparison/viewer.js",
-          "sha256": "076dffe901f51bf152cd956b93698d7e73fb33a584fcfe779c778bed7706396a",
-          "bytes": 21858
+          "sha256": "8b87c6a23928e3e3ecff330b2a7d8235d429cdac938e532437b0a99f0afc973f",
+          "bytes": 21885
         }
       ]
     }

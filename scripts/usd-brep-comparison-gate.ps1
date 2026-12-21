@@ -1,7 +1,7 @@
 # Exact-byte release exception for one authored-hand diagnostic route.
 $UsdBrepRoute = "robotic-hand/usd-brep-comparison"
 $UsdBrepCsp = "default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests"
-$UsdBrepInventorySha256 = "2cfef793d28326a9220c0d8fbfb7fc99a5a44232e2d3154f6bbd511f42a663fa"
+$UsdBrepInventorySha256 = "30defcc3b788cb89ee3c61c170227e7c1edcb62d2fb04a74d9de2c727ce8f5b4"
 
 function Get-UsdBrepTextSha256 {
   param([string]$Text)
@@ -20,7 +20,7 @@ function Assert-UsdBrepComparisonRelease {
   }
   if ($records.Count -ne 1) { throw "USD BRep route needs one exact reviewed release record" }
   $record = $records[0]
-  if ($record.id -ne "halden-authored-usd-brep-diagnostic-20261014" -or $record.route -ne "/$UsdBrepRoute/" -or
+  if ($record.id -ne "sunnyhand-authored-usd-brep-diagnostic-20261014" -or $record.route -ne "/$UsdBrepRoute/" -or
       $record.owner -ne "Sunnyday Technologies" -or $record.reviewed_on -ne "2026-10-14" -or
       $record.source_geometry_included -ne $true -or $record.private_evaluator_answer_key_files_included -ne $false -or
       $record.benchmark_scores_changed -ne $false -or $record.NVIDIA_drop_in_ready -ne $false -or
