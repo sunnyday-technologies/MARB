@@ -1,6 +1,6 @@
 """Extract reviewed Mk-IV assets from the exact supplied static HTML.
 
-Usage: python scripts/patch_halden_thumb.py ORIGINAL_HTML OUTPUT_DIRECTORY
+Usage: python scripts/patch_sunnyhand_mkiv.py ORIGINAL_HTML OUTPUT_DIRECTORY
 Geometry, transforms, pose values and motion logic are unchanged.
 """
 from pathlib import Path
@@ -8,7 +8,7 @@ import hashlib
 import re
 import sys
 
-ORIGINAL_SHA256 = '5c6a769e48ae89658ec1ff689b456a2b958479a2e506d64fdaaab4f7cb31d3e5'
+ORIGINAL_SHA256 = 'c564cb03c7c7c071246300504b6f3213df3a9c1bbb9685ab244b1d52062a1c66'
 PATCHES = (
     (b'shadows:!0,dpr:[1,1.75],camera:{position:[-210,168,312],fov:32,',
      b'shadows:{type:1},dpr:[1,1.75],camera:{position:[-210,168,312],fov:50,'),
@@ -39,6 +39,6 @@ if __name__ == '__main__':
     source, target = map(Path, sys.argv[1:])
     target.mkdir(parents=True, exist_ok=True)
     for extension, data in zip(('js', 'css'), extract(source.read_bytes())):
-        name = f'halden-mkiv-{hashlib.sha256(data).hexdigest()[:12]}.{extension}'
+        name = f'sunnyhand-mkiv-{hashlib.sha256(data).hexdigest()[:12]}.{extension}'
         (target / name).write_bytes(data)
         print(name)
