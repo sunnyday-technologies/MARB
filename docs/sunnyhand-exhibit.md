@@ -1,6 +1,6 @@
-# Halden Mk-IV interactive exhibit
+# SunnyHand Mk-IV interactive exhibit
 
-Published route: `/robotic-hand/halden-mkiii/` (retained for existing links).
+Published route: `/robotic-hand/sunnyhand-mkiv/`.
 
 This is the user-supplied 59-part hand concept, published as an unscored exhibit.
 The inventory includes modeled servos, capstans, tendons, return elastics,
@@ -21,8 +21,9 @@ from the demo. The existing benchmark registry and report remain unchanged.
   of modeled components without asserting physical function. Three additional
   wording changes identify price/material allowances and bench time as estimates
   and avoid asserting that the proposed supply supports simultaneous servo loads.
-  `scripts/patch_halden_bom.py` reproduces extraction and corrections from the
-  exact original HTML. Geometry, transforms, pose values and
+  `scripts/patch_sunnyhand_bom.py` reproduces extraction and corrections from the
+  exact original HTML. Three display labels use the current SunnyHand Mk-IV name.
+  Geometry, transforms, pose values and
   motion logic are unchanged.
 - The publication wrapper adds MARB navigation, context, metadata and a
   responsive frame. External font requests are removed; system fallbacks apply.
@@ -82,6 +83,6 @@ inline executable scripts, eval, connections, workers or remote fonts.
 
 To update the application, review the replacement bundle and notices, update
 the pinned hash and SRI together, and repeat release-gate and browser checks.
-`tests.test_halden_publication` exercises actual release acceptance and rejection
+`tests.test_sunnyhand_publication` exercises actual release acceptance and rejection
 for a modified bundle, missing SRI, additional scripts, scripts on other pages,
 and broader CSP permissions. The test requires PowerShell 7.
