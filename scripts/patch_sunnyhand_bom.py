@@ -1,6 +1,6 @@
 """Extract reviewed Mk-IV assets from the exact supplied static HTML.
 
-Usage: python scripts/patch_halden_bom.py ORIGINAL_HTML OUTPUT_DIRECTORY
+Usage: python scripts/patch_sunnyhand_bom.py ORIGINAL_HTML OUTPUT_DIRECTORY
 Geometry, transforms, pose values and motion logic are unchanged.
 """
 from pathlib import Path
@@ -37,6 +37,14 @@ def extract(data):
         if module.count(before) != 1:
             raise ValueError('Reviewed patch target is not unique')
         module = module.replace(before, after)
+    # Only the versioned title, shopping list and eyebrow in this pinned export.
+    module, titles = re.subn(
+        rb'children:`[A-Za-z]+ Mk-IV( shopping list)?`',
+        rb'children:`SunnyHand Mk-IV\1`', module)
+    module, badges = re.subn(
+        rb'children:`[A-Z]+ MK-IV`', b'children:`SUNNYHAND MK-IV`', module)
+    if (titles, badges) != (2, 1):
+        raise ValueError('Expected three Mk-IV display labels')
     return module, styles[0]
 
 
@@ -44,6 +52,6 @@ if __name__ == '__main__':
     source, target = map(Path, sys.argv[1:])
     target.mkdir(parents=True, exist_ok=True)
     for extension, data in zip(('js', 'css'), extract(source.read_bytes())):
-        name = f'halden-mkiv-{hashlib.sha256(data).hexdigest()[:12]}.{extension}'
+        name = f'sunnyhand-mkiv-{hashlib.sha256(data).hexdigest()[:12]}.{extension}'
         (target / name).write_bytes(data)
         print(name)

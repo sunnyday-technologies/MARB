@@ -8,12 +8,12 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 PWSH = shutil.which('pwsh') or os.environ.get('MARB_TEST_PWSH')
-PAGE = 'publishing/robotic-hand/halden-mkiii/index.html'
-MODULE = 'publishing/robotic-hand/halden-mkiii/assets/halden-mkiv-bcc0fe68823a.js'
+PAGE = 'publishing/robotic-hand/sunnyhand-mkiv/index.html'
+MODULE = 'publishing/robotic-hand/sunnyhand-mkiv/assets/sunnyhand-mkiv-d14a56190571.js'
 
 
 @unittest.skipUnless(PWSH, 'PowerShell 7 required for release-gate integration')
-class HaldenReleaseGateTests(unittest.TestCase):
+class SunnyHandReleaseGateTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
@@ -48,11 +48,11 @@ class HaldenReleaseGateTests(unittest.TestCase):
     def test_modified_bundle_is_rejected(self):
         with (self.root / MODULE).open('ab') as file:
             file.write(b'\n/* unreviewed change */')
-        self.gate('Unreviewed Halden module bytes')
+        self.gate('Unreviewed SunnyHand Mk-IV module bytes')
 
     def test_missing_integrity_is_rejected(self):
         self.change(PAGE, 'integrity="sha256-', 'data-hash="sha256-')
-        self.gate('Halden must load exactly one reviewed module with SRI')
+        self.gate('SunnyHand Mk-IV must load exactly one reviewed module with SRI')
 
     def test_additional_script_is_rejected(self):
         self.change(PAGE, '</head>', '<script src="https://example.com/unreviewed.js"></script></head>')
@@ -60,7 +60,7 @@ class HaldenReleaseGateTests(unittest.TestCase):
 
     def test_module_on_other_route_is_rejected(self):
         self.change('publishing/robotic-hand/index.html', '</head>',
-                    '<script src="/robotic-hand/halden-mkiii/assets/halden-mkiv-bcc0fe68823a.js"></script></head>')
+                    '<script src="/robotic-hand/sunnyhand-mkiv/assets/sunnyhand-mkiv-d14a56190571.js"></script></head>')
         self.gate('Unapproved executable script')
 
     def test_broad_csp_allowance_is_rejected(self):
