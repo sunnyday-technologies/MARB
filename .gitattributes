@@ -40,7 +40,7 @@ scripts/hooks/* text eol=lf
 # LF so a clean Windows checkout reproduces the same crawler and CSP checks.
 /publishing/** text eol=lf
 # Keep the user-supplied executable bundle byte-identical for SRI.
-/publishing/robotic-hand/halden-mkiii/assets/** -text -whitespace
+/publishing/robotic-hand/sunnyhand-mkiv/assets/** -text -whitespace
 /publishing/*.jpg -text
 /publishing/*.jpeg -text
 /publishing/*.png -text
