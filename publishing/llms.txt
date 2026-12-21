@@ -6,10 +6,10 @@
 
 - Benchmark home: https://marb.cadclaw.io/
 - M3-CRETE board, provisional measurements separate from historical rankings: https://marb.cadclaw.io/#board
-- Robotic hand board, Amazing Hand baseline and separate Halden/DexHand development results, all unranked: https://marb.cadclaw.io/robotic-hand/
-- NVIDIA USD BRep/SMLib and Open CASCADE/OCP comparison of the authored Halden hand, experimental and unscored, with qualification failures and downloadable measurements retained: https://marb.cadclaw.io/robotic-hand/usd-brep-comparison/
-- HandBench local development update, October 4: https://marb.cadclaw.io/robotic-hand/halden-local-update/
-- Halden Mk-IV interactive exhibit (59-part hand concept with modeled servos and tendons, unscored; separate from Amazing Hand): https://marb.cadclaw.io/robotic-hand/halden-mkiii/
+- Robotic hand board, Amazing Hand baseline and separate SunnyHand Mk-IV/DexHand development results, all unranked: https://marb.cadclaw.io/robotic-hand/
+- NVIDIA USD BRep/SMLib and Open CASCADE/OCP comparison of the authored SunnyHand Mk-IV, experimental and unscored, with qualification failures and downloadable measurements retained: https://marb.cadclaw.io/robotic-hand/usd-brep-comparison/
+- HandBench local development update, October 4: https://marb.cadclaw.io/robotic-hand/sunnyhand-local-update/
+- SunnyHand Mk-IV interactive exhibit (59-part hand concept with modeled servos and tendons, unscored; separate from Amazing Hand): https://marb.cadclaw.io/robotic-hand/sunnyhand-mkiv/
 - HandBench baseline article: https://marb.cadclaw.io/robotic-hand/handbench-baseline/
 - HandBench technical report (internally reviewed pilot, unranked; actual assembly figures, PDF and component CSV): https://marb.cadclaw.io/robotic-hand/handbench-technical-report/
 - Astra vs Grok Bot, provisional artifact comparison (not leaderboard entries): https://marb.cadclaw.io/astra-vs-grok/
@@ -19,7 +19,7 @@
 - MARB v0.9 recap: https://marb.cadclaw.io/recap/
 - CADCLAW engine: https://cadclaw.io/
 
-- Halden Mk-IV design review (unbuilt concept, separate from benchmark scores): https://marb.cadclaw.io/robotic-hand/dexter/
+- SunnyHand Mk-IV design review (unbuilt concept, separate from benchmark scores): https://marb.cadclaw.io/robotic-hand/sunnyhand-design-review/
 
 ## Machine-readable resources
 
@@ -31,7 +31,7 @@
 
 ## Current public record
 
-- October 4 development update: local qwen3-vl:32b completed the Halden workflow with an anchor-only return, 0/48 scored groups at 1 mm. Six local preparation/repair attempts are retained under changing conditions. Separately, gpt-6-astra Medium returned all 101 instances of a partial DexHand snapshot, with 16/100 non-anchor matches under a 5 mm screen; an earlier failed hand attempt is also retained. Different cases, tolerances and assistance prevent model ranking. No new registered leaderboard entries or physical validation; nightly scheduling remains outstanding.
+- October 4 development update: local qwen3-vl:32b completed the SunnyHand Mk-IV workflow with an anchor-only return, 0/48 scored groups at 1 mm. Six local preparation/repair attempts are retained under changing conditions. Separately, gpt-6-astra Medium returned all 101 instances of a partial DexHand snapshot, with 16/100 non-anchor matches under a 5 mm screen; an earlier failed hand attempt is also retained. Different cases, tolerances and assistance prevent model ranking. No new registered leaderboard entries or physical validation; nightly scheduling remains outstanding.
 - Current repository scoring specification: v0.12. Dated board cells retain their recorded v0.9 tags.
 - The repository run registry contains 43 records at this source revision. Site boards are dated editorial snapshots and can summarize fewer cells.
 - September 17 update: five Astra/Grok Bot artifact measurements appear separately as provisional, unranked results. Historical M3-CRETE standings are unchanged. The September 19 HandBench article adds six initial Amazing Hand attempts, with five native placement measurements and one ungraded outcome, separately from ranked entries. ORCA remains in preparation. Hand and M3-CRETE scores must not be pooled.

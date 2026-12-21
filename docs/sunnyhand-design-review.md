@@ -1,10 +1,10 @@
-# Halden Mk-IV: from an assembly benchmark to a manufacturing design brief
+# SunnyHand Mk-IV: from an assembly benchmark to a manufacturing design brief
 
 **Sunnyday Technologies · Design review · September 27, 2026**
 
-Halden Mk-IV is an AI-assisted robotic-hand design project with human direction and review. The name originated with the design agent. It remains an unbuilt concept, separate from the scored or unranked reconstruction attempts in MARB HandBench.
+SunnyHand Mk-IV is an AI-assisted robotic-hand design project with human direction and review. It remains an unbuilt concept, separate from the scored or unranked reconstruction attempts in MARB HandBench.
 
-![Actual published hand in its rest pose.](/media/dexter/dexter-rest.png)
+![Actual published hand in its rest pose.](/media/sunnyhand/sunnyhand-rest.png)
 
 *Figure 1. The published exhibit captured September 27. The 59 displayed components describe a digital assembly. The interface’s “functional hand” label is not evidence of physical operation.*
 
@@ -14,7 +14,7 @@ The original HandBench work asked models to reconstruct existing hands. The sour
 
 An exploratory assembly request then produced an independently generated visual hand rather than the requested Amazing Hand. That was not a successful reconstruction. Sunnyday subsequently changed the objective: develop a hand around economic value, considering useful motion, accessible components, fabrication and assembly.
 
-The build history contains repeated human interventions, including thumb corrections, material questions and bill-of-materials revisions. It does not support a one-prompt or fully autonomous engineering claim. The earlier [HandBench technical report](https://marb.cadclaw.io/robotic-hand/handbench-technical-report/) documents the reconstruction pilot; its scores and budgets do not measure Halden Mk-IV’s design quality.
+The build history contains repeated human interventions, including thumb corrections, material questions and bill-of-materials revisions. It does not support a one-prompt or fully autonomous engineering claim. The earlier [HandBench technical report](https://marb.cadclaw.io/robotic-hand/handbench-technical-report/) documents the reconstruction pilot; its scores and budgets do not measure SunnyHand Mk-IV’s design quality.
 
 ## What the current concept contains
 
@@ -65,7 +65,7 @@ Bending a thumb is different from turning it toward the fingers. A convincing po
 
 The development record shows a five-servo alternative followed by a return to six servos and revisions to the thumb hinge. The current exhibit uses an angled thumb hinge, with bending controlled separately. That history illustrates the economic trade-off: removing a motor reduces the parts subtotal, but only helps if the remaining mechanism can perform the intended tasks.
 
-![Actual published pinch preset and its controls.](/media/dexter/dexter-pinch.png)
+![Actual published pinch preset and its controls.](/media/sunnyhand/sunnyhand-pinch.png)
 
 *Figure 2. The current pinch preset, captured from the live exhibit set to a 140° opposition angle. A rendered pose does not establish tendon routing, contact force or a successful physical grasp.*
 

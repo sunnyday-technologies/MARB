@@ -1,6 +1,6 @@
 // Runtime rigid transforms only. Geometry and engineering evidence stay frozen.
 export async function install({metadata,state,THREE,requestRender,applyMotion}){
-  if(metadata.schema!=='halden.matching_revision_motion.v1'||metadata.source_sha256!==state.manifest.source_step_sha256||metadata.source_commit!=='edbd541b1a9d2e9eb7eb5706309239aa3d94e2e6'||metadata.joints.length!==15)throw new Error('Matching-source motion contract mismatch');
+  if(metadata.schema!=='sunnyhand.matching_revision_motion.v1'||metadata.source_sha256!==state.manifest.source_step_sha256||metadata.source_commit!=='edbd541b1a9d2e9eb7eb5706309239aa3d94e2e6'||metadata.joints.length!==15)throw new Error('Matching-source motion contract mismatch');
   const byId=new Map(metadata.joints.map(j=>[j.joint_id,j]));
   const chains=new Map(metadata.parts.map(p=>[p.group_id,p.illustrative_joint_chain]));
   for(const g of state.manifest.groups)if(!chains.has(g.id))throw new Error('Motion occurrence mapping mismatch');
