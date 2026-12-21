@@ -1,6 +1,6 @@
-Halden Mk-IV USD BRep diagnostic comparison
+SunnyHand Mk-IV USD BRep diagnostic comparison
 
-Authored Halden geometry and viewer integration: Sunnyday Technologies.
+Authored SunnyHand Mk-IV geometry and viewer integration: Sunnyday Technologies.
 The owner authorized this bounded public demonstration on 2026-10-14.
 The page includes source-hand geometry, saved exact USD and display meshes.
 It does not include private evaluator answer-key files or change benchmark scores.
