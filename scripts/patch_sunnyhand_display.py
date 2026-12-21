@@ -1,6 +1,6 @@
 """Apply two reviewed display corrections to the original supplied JS bundle.
 
-Usage: python scripts/patch_halden_display.py ORIGINAL_JS OUTPUT_JS
+Usage: python scripts/patch_sunnyhand_display.py ORIGINAL_JS OUTPUT_JS
 No hand geometry, transforms, kinematics or pose values are changed.
 """
 from pathlib import Path
@@ -16,7 +16,7 @@ PATCHES = (
 
 def patch(data):
     if hashlib.sha256(data).hexdigest() != ORIGINAL_SHA256:
-        raise ValueError('Expected the exact original Halden bundle')
+        raise ValueError('Expected the exact original SunnyHand Mk-IV bundle')
     for before, after in PATCHES:
         if data.count(before) != 1:
             raise ValueError('Display patch target is not unique')
