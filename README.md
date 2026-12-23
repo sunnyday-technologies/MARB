@@ -16,6 +16,15 @@ Project home: [marb.cadclaw.io](https://marb.cadclaw.io).
 
 ---
 
+## Can it handle a change?
+
+Save the first repair. Then change the brief and see what else moved.
+The [assembly change grader](spec/ASSEMBLY_CHANGE.md) checks placements
+and STEP exports separately. Run the synthetic controls from this checkout
+with `python -m grader.assembly_change_demo ../change-demo`.
+The [pilot results](https://marb.cadclaw.io/studies/assembly-change/)
+sit outside the historical rankings.
+
 ## What it grades (v0.12)
 
 MARB grades three positional metrics against the answer key, under a fixed,
